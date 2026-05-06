@@ -1,0 +1,51 @@
+# 기기별 설정
+settings.json
+settings.backup.json
+settings.local.json
+settings-changelog.md
+mcp.json
+keybindings.json
+restore-settings.ps1
+startup.log
+stats-cache.json
+
+# 인증/토큰
+.credentials.json
+credentials/
+tokens/
+
+# 캐시/임시/로그
+.cache/
+cache/
+paste-cache/
+file-history/
+shell-snapshots/
+telemetry/
+debug/
+history.jsonl
+*.lock
+*.tmp
+
+# 대화 히스토리
+*.jsonl
+
+# 프로젝트 폴더: 전부 무시 후 memory만 허용
+projects/*
+!projects/C--Users-jjw30/
+projects/C--Users-jjw30/*
+!projects/C--Users-jjw30/memory/
+
+# 시스템 폴더
+agents/
+backups/
+channels/
+mcp-memory/
+memory/
+plans/
+plugins/
+sessions/
+skills/
+todos/
+
+# IDE
+.vscode/
