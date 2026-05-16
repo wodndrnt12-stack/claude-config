@@ -1,0 +1,40 @@
+language = "en"
+
+[log]
+level = "info"
+
+[stream_preview]
+enabled = true
+interval_ms = 1500
+min_delta_chars = 30
+max_chars = 2000
+
+[display]
+mode = "full"
+thinking_messages = false
+tool_messages = false
+
+[instant_reply]
+enabled = true
+content = "🤔 Thinking..."
+
+[[projects]]
+name = "green"
+admin_from = "8381075888"
+reset_on_idle_mins = 30
+
+[projects.agent]
+type = "claudecode"
+
+[projects.agent.options]
+work_dir = "D:/00. AI automation/0. Telegram"
+mode = "default"
+
+[[projects.platforms]]
+type = "telegram"
+
+[projects.platforms.options]
+token = "8578295372:AAFLvuXWjGniSvfFqe0Gg5Rt95FMLGph5BI"
+allow_from = "8381075888"
+progress_style = "compact"
+enable_reactions = true

@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(*)",
+      "Edit(*)",
+      "Write(*)",
+      "Read(*)",
+      "Glob(*)",
+      "Grep(*)",
+      "WebFetch(*)",
+      "WebSearch(*)",
+      "PowerShell(*)",
+      "Agent(*)",
+      "ToolSearch(*)",
+      "mcp__*"
+    ]
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -WindowStyle Hidden -Command \"(New-Object System.Media.SoundPlayer 'C:/Windows/Media/notify.wav').PlaySync()\" < /dev/null"
+          }
+        ]
+      }
+    ]
+  },
+  "autoCompactEnabled": true,
+  "dangerouslySkipPermissions": true
+}
