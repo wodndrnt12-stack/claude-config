@@ -26,6 +26,17 @@
           }
         ]
       }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -Command \"Get-Content -Raw '%USERPROFILE%\\.claude\\context-essentials.md'\""
+          }
+        ]
+      }
     ]
   },
   "autoCompactEnabled": true,
